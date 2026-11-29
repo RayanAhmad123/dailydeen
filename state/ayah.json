@@ -146,7 +146,8 @@
     "ay_brotherhood",
     "ay_wisdom",
     "ay_whoforgives",
-    "ay_entrust"
+    "ay_entrust",
+    "ay_period"
   ],
   "used_clips": [
     "f11",
@@ -175,7 +176,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_entrust",
+  "last": "ay_period",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -252,7 +253,8 @@
     "ay_brotherhood": "ar",
     "ay_wisdom": "ar",
     "ay_whoforgives": "ar",
-    "ay_entrust": "ar"
+    "ay_entrust": "ar",
+    "ay_period": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
@@ -296,7 +298,8 @@
     "ay_wadud": 1,
     "ay_neglected": 1,
     "ay_perish": 1,
-    "ay_tried": 1
+    "ay_tried": 1,
+    "ay_support": 1
   },
   "reused_footage": {
     "ay_easeway": [
@@ -402,6 +405,9 @@
     ],
     "ay_entrust": [
       "ay_tried"
+    ],
+    "ay_period": [
+      "ay_support"
     ]
   },
   "footage_alert_last": "2026-11-26"
