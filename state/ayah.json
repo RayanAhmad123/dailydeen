@@ -147,7 +147,8 @@
     "ay_wisdom",
     "ay_whoforgives",
     "ay_entrust",
-    "ay_period"
+    "ay_period",
+    "ay_persevere"
   ],
   "used_clips": [
     "f11",
@@ -176,7 +177,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_period",
+  "last": "ay_persevere",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -254,13 +255,14 @@
     "ay_wisdom": "ar",
     "ay_whoforgives": "ar",
     "ay_entrust": "ar",
-    "ay_period": "ar"
+    "ay_period": "ar",
+    "ay_persevere": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
     "ay_be": 1,
     "ay_living": 1,
-    "ay_account": 1,
+    "ay_account": 2,
     "ay_why": 1,
     "ay_cave": 1,
     "ay_healing": 1,
@@ -277,7 +279,7 @@
     "ay_found": 1,
     "ay_forgiver": 1,
     "ay_spouses": 1,
-    "ay_complain": 1,
+    "ay_complain": 2,
     "ay_hashr": 1,
     "ay_nasr": 1,
     "ay_decree": 1,
@@ -408,6 +410,10 @@
     ],
     "ay_period": [
       "ay_support"
+    ],
+    "ay_persevere": [
+      "ay_account",
+      "ay_complain"
     ]
   },
   "footage_alert_last": "2026-11-26"
