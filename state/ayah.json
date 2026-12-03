@@ -150,7 +150,8 @@
     "ay_period",
     "ay_persevere",
     "ay_mercynear",
-    "ay_feed"
+    "ay_feed",
+    "ay_within"
   ],
   "used_clips": [
     "f11",
@@ -179,7 +180,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_feed",
+  "last": "ay_within",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -260,7 +261,8 @@
     "ay_period": "ar",
     "ay_persevere": "ar",
     "ay_mercynear": "ar",
-    "ay_feed": "ar"
+    "ay_feed": "ar",
+    "ay_within": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
@@ -273,7 +275,7 @@
     "ay_fil": 2,
     "ay_taste": 1,
     "ay_sufficient": 1,
-    "ay_greater": 1,
+    "ay_greater": 2,
     "ay_adornment": 1,
     "ay_graves": 1,
     "ay_hereafter": 1,
@@ -424,7 +426,10 @@
     ],
     "ay_feed": [
       "ay_fil"
+    ],
+    "ay_within": [
+      "ay_greater"
     ]
   },
-  "footage_alert_last": "2026-11-26"
+  "footage_alert_last": "2026-12-03"
 }
