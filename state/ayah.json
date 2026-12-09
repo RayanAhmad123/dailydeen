@@ -156,7 +156,8 @@
     "ay_goodthings",
     "ay_sabrjameel",
     "ay_reflect",
-    "ay_dawn"
+    "ay_dawn",
+    "ay_messenger"
   ],
   "used_clips": [
     "f11",
@@ -185,7 +186,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_dawn",
+  "last": "ay_messenger",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -272,7 +273,8 @@
     "ay_goodthings": "ar",
     "ay_sabrjameel": "ar",
     "ay_reflect": "ar",
-    "ay_dawn": "ar"
+    "ay_dawn": "ar",
+    "ay_messenger": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
@@ -294,7 +296,7 @@
     "ay_bounty": 1,
     "ay_found": 1,
     "ay_forgiver": 1,
-    "ay_spouses": 1,
+    "ay_spouses": 2,
     "ay_complain": 2,
     "ay_hashr": 2,
     "ay_nasr": 2,
@@ -455,6 +457,9 @@
     "ay_dawn": [
       "ay_living",
       "ay_kafirun"
+    ],
+    "ay_messenger": [
+      "ay_spouses"
     ]
   },
   "footage_alert_last": "2026-12-03"

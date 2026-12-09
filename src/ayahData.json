@@ -1,42 +1,10 @@
 {
-  "id": "ay_dawn",
-  "arabic": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّٰتٍۢ وَعُيُونٍ ءَاخِذِينَ مَآ ءَاتَىٰهُمْ رَبُّهُمْ ۚ إِنَّهُمْ كَانُوا۟ قَبْلَ ذَٰلِكَ مُحْسِنِينَ كَانُوا۟ قَلِيلًۭا مِّنَ ٱلَّيْلِ مَا يَهْجَعُونَ وَبِٱلْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
-  "translation": "Indeed, the righteous will be among gardens and springs, Accepting what their Lord has given them. Indeed, they were before that doers of good. They used to sleep but little of the night, And in the hours before dawn they would ask forgiveness, And from their properties was given the right of the needy petitioner and the deprived.",
-  "reference": "Quran 51:15-19",
-  "clipFile": "reflection/ay_dawn.mp4",
-  "audioFile": "recitation/ay_dawn.mp3",
-  "durationSec": 34.05,
-  "lang": "ar",
-  "segments": [
-    {
-      "arabic": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّٰتٍۢ وَعُيُونٍ",
-      "translation": "Indeed, the righteous will be among gardens and springs,",
-      "startSec": 0.0,
-      "endSec": 6.67
-    },
-    {
-      "arabic": "ءَاخِذِينَ مَآ ءَاتَىٰهُمْ رَبُّهُمْ ۚ إِنَّهُمْ كَانُوا۟ قَبْلَ ذَٰلِكَ مُحْسِنِينَ",
-      "translation": "Accepting what their Lord has given them. Indeed, they were before that doers of good.",
-      "startSec": 6.67,
-      "endSec": 15.82
-    },
-    {
-      "arabic": "كَانُوا۟ قَلِيلًۭا مِّنَ ٱلَّيْلِ مَا يَهْجَعُونَ",
-      "translation": "They used to sleep but little of the night,",
-      "startSec": 15.82,
-      "endSec": 21.08
-    },
-    {
-      "arabic": "وَبِٱلْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ",
-      "translation": "And in the hours before dawn they would ask forgiveness,",
-      "startSec": 21.08,
-      "endSec": 25.19
-    },
-    {
-      "arabic": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
-      "translation": "And from their properties was given the right of the needy petitioner and the deprived.",
-      "startSec": 25.19,
-      "endSec": 33.69
-    }
-  ]
+  "id": "ay_messenger",
+  "arabic": "لَقَدْ جَآءَكُمْ رَسُولٌۭ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌۭ رَّحِيمٌۭ",
+  "translation": "There has certainly come to you a Messenger from among yourselves. Grievous to him is what you suffer; he is concerned over you and to the believers is kind and merciful.",
+  "reference": "Quran 9:128",
+  "clipFile": "reflection/ay_messenger.mp4",
+  "audioFile": "recitation/ay_messenger.mp3",
+  "durationSec": 21.44,
+  "lang": "ar"
 }
