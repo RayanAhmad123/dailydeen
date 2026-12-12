@@ -159,7 +159,8 @@
     "ay_dawn",
     "ay_messenger",
     "ay_provides",
-    "ay_anger"
+    "ay_anger",
+    "ay_blindhearts"
   ],
   "used_clips": [
     "f11",
@@ -188,7 +189,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_anger",
+  "last": "ay_blindhearts",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -278,7 +279,8 @@
     "ay_dawn": "ar",
     "ay_messenger": "ar",
     "ay_provides": "ar",
-    "ay_anger": "ar"
+    "ay_anger": "ar",
+    "ay_blindhearts": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
@@ -289,7 +291,7 @@
     "ay_cave": 1,
     "ay_healing": 2,
     "ay_fil": 2,
-    "ay_taste": 1,
+    "ay_taste": 2,
     "ay_sufficient": 2,
     "ay_greater": 2,
     "ay_adornment": 2,
@@ -470,6 +472,9 @@
     ],
     "ay_anger": [
       "ay_owner"
+    ],
+    "ay_blindhearts": [
+      "ay_taste"
     ]
   },
   "footage_alert_last": "2026-12-10"
