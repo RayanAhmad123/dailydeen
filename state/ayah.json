@@ -162,7 +162,8 @@
     "ay_anger",
     "ay_blindhearts",
     "ay_brothers",
-    "ay_succeeded"
+    "ay_succeeded",
+    "ay_whatyoulove"
   ],
   "used_clips": [
     "f11",
@@ -191,7 +192,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_succeeded",
+  "last": "ay_whatyoulove",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -284,7 +285,8 @@
     "ay_anger": "ar",
     "ay_blindhearts": "ar",
     "ay_brothers": "ar",
-    "ay_succeeded": "ar"
+    "ay_succeeded": "ar",
+    "ay_whatyoulove": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
@@ -292,7 +294,7 @@
     "ay_living": 2,
     "ay_account": 2,
     "ay_why": 1,
-    "ay_cave": 1,
+    "ay_cave": 2,
     "ay_healing": 2,
     "ay_fil": 2,
     "ay_taste": 2,
@@ -487,6 +489,9 @@
     ],
     "ay_succeeded": [
       "ay_bounty"
+    ],
+    "ay_whatyoulove": [
+      "ay_cave"
     ]
   },
   "footage_alert_last": "2026-12-10"
