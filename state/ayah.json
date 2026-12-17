@@ -164,7 +164,8 @@
     "ay_brothers",
     "ay_succeeded",
     "ay_whatyoulove",
-    "ay_pourpatience"
+    "ay_pourpatience",
+    "ay_change"
   ],
   "used_clips": [
     "f11",
@@ -193,7 +194,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_pourpatience",
+  "last": "ay_change",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -288,7 +289,8 @@
     "ay_brothers": "ar",
     "ay_succeeded": "ar",
     "ay_whatyoulove": "ar",
-    "ay_pourpatience": "ar"
+    "ay_pourpatience": "ar",
+    "ay_change": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
@@ -303,8 +305,8 @@
     "ay_sufficient": 2,
     "ay_greater": 2,
     "ay_adornment": 2,
-    "ay_graves": 1,
-    "ay_hereafter": 1,
+    "ay_graves": 2,
+    "ay_hereafter": 2,
     "ay_alaq": 1,
     "ay_cure": 1,
     "ay_bounty": 2,
@@ -320,7 +322,7 @@
     "ay_kafirun": 2,
     "ay_owner": 2,
     "ay_relief": 2,
-    "ay_play": 1,
+    "ay_play": 2,
     "ay_guardian": 1,
     "ay_iam": 1,
     "ay_musa": 1,
@@ -331,7 +333,7 @@
     "ay_servants": 2,
     "ay_wadud": 2,
     "ay_neglected": 1,
-    "ay_perish": 1,
+    "ay_perish": 2,
     "ay_tried": 1,
     "ay_support": 1
   },
@@ -497,7 +499,13 @@
     ],
     "ay_pourpatience": [
       "ay_respond"
+    ],
+    "ay_change": [
+      "ay_graves",
+      "ay_hereafter",
+      "ay_perish",
+      "ay_play"
     ]
   },
-  "footage_alert_last": "2026-12-10"
+  "footage_alert_last": "2026-12-17"
 }
