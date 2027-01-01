@@ -167,7 +167,8 @@
     "ay_pourpatience",
     "ay_change",
     "ay_withhold",
-    "ay_walk"
+    "ay_walk",
+    "ay_whosees"
   ],
   "used_clips": [
     "f11",
@@ -196,7 +197,7 @@
     "f24",
     "f25"
   ],
-  "last": "ay_walk",
+  "last": "ay_whosees",
   "meta_lang": {
     "ay_kafirun": "en",
     "ay_nasr": "ar",
@@ -294,7 +295,8 @@
     "ay_pourpatience": "ar",
     "ay_change": "ar",
     "ay_withhold": "ar",
-    "ay_walk": "ar"
+    "ay_walk": "ar",
+    "ay_whosees": "ar"
   },
   "montage_reuse": {
     "ay_ayyub": 1,
@@ -312,7 +314,7 @@
     "ay_graves": 2,
     "ay_hereafter": 2,
     "ay_alaq": 2,
-    "ay_cure": 1,
+    "ay_cure": 2,
     "ay_bounty": 2,
     "ay_found": 1,
     "ay_forgiver": 2,
@@ -515,6 +517,9 @@
     ],
     "ay_walk": [
       "ay_tidings"
+    ],
+    "ay_whosees": [
+      "ay_cure"
     ]
   },
   "footage_alert_last": "2026-12-30"
